@@ -1,0 +1,175 @@
+/* ===== Little Lemon brand tokens ===== */
+:root {
+  --green: #495e57;
+  --yellow: #f4ce14;
+  --salmon: #ee9972;
+  --peach: #fbdabb;
+  --light: #edefee;
+  --dark: #333333;
+  --error: #b00020;
+  --radius: 16px;
+  --font-display: "Markazi Text", Georgia, serif;
+  --font-body: "Karla", Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  color: var(--dark);
+  background: #fff;
+  line-height: 1.5;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+h1,
+h2 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  line-height: 1;
+}
+
+h1 { font-size: 4rem; margin: 0 0 0.25rem; }
+h2 { font-size: 2.5rem; }
+
+a { color: var(--green); }
+
+.container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+/* Accessibility helpers */
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: var(--yellow);
+  padding: 0.5rem 1rem;
+  z-index: 100;
+}
+.skip-link:focus { left: 0; }
+
+:focus-visible {
+  outline: 3px solid var(--salmon);
+  outline-offset: 2px;
+}
+
+/* Buttons */
+.button {
+  display: inline-block;
+  border: none;
+  border-radius: var(--radius);
+  padding: 0.75rem 1.5rem;
+  font: 700 1.1rem var(--font-body);
+  text-decoration: none;
+  cursor: pointer;
+}
+.button-primary { background: var(--yellow); color: var(--dark); }
+.button-primary:hover { background: var(--salmon); }
+.button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* ===== Header & navigation ===== */
+.site-header { background: #fff; position: sticky; top: 0; z-index: 10; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; padding: 0.75rem 0; }
+.brand { display: flex; align-items: center; gap: 0.5rem; font-weight: 800; color: var(--green); text-decoration: none; letter-spacing: 1px; }
+.nav-list { list-style: none; display: flex; gap: 1.5rem; margin: 0; padding: 0; }
+.nav-list a { text-decoration: none; font-weight: 700; color: var(--dark); }
+.nav-list a.active, .nav-list a:hover { color: var(--green); text-decoration: underline; }
+.nav-toggle { display: none; background: none; border: none; font-size: 1.75rem; cursor: pointer; }
+
+/* ===== Hero ===== */
+.hero { background: var(--green); color: #fff; padding: 3rem 0; }
+.hero h1 { color: var(--yellow); }
+.hero-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; }
+.subtitle { font-family: var(--font-display); font-size: 2.5rem; margin: 0 0 1rem; }
+.hero-image { border-radius: var(--radius); }
+
+/* ===== Specials ===== */
+.specials { padding: 3rem 0; }
+.section-heading { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+.card { background: var(--light); border-radius: var(--radius) var(--radius) 0 0; overflow: hidden; }
+.card-body { padding: 1rem 1.25rem; }
+.card-title { display: flex; justify-content: space-between; align-items: center; }
+.card-title h3 { margin: 0; }
+.price { color: var(--salmon); font-weight: 700; }
+
+/* ===== Testimonials ===== */
+.testimonials { background: var(--light); padding: 3rem 0; text-align: center; }
+.review-grid { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+.review { background: #fff; border-radius: var(--radius); padding: 1rem; }
+.review p { color: var(--yellow); font-size: 1.25rem; margin: 0; }
+.review blockquote { margin: 0; }
+
+/* ===== About ===== */
+.about { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; padding: 3rem 0; }
+.about h2 { color: var(--green); font-size: 4rem; margin: 0; }
+.about img { border-radius: var(--radius); }
+
+/* ===== Booking form ===== */
+.booking, .confirmed { padding: 3rem 0; max-width: 640px; }
+.booking h1, .confirmed h1 { color: var(--green); }
+.booking-form { display: grid; gap: 1.5rem; }
+.booking-form fieldset { border: 2px solid var(--light); border-radius: var(--radius); padding: 1.25rem; display: grid; gap: 0.5rem; }
+.booking-form legend { font-weight: 800; color: var(--green); padding: 0 0.5rem; }
+.booking-form label { font-weight: 700; }
+.booking-form input:not([type="radio"]),
+.booking-form select,
+.booking-form textarea {
+  width: 100%;
+  padding: 0.65rem;
+  font: inherit;
+  border: 2px solid #c9cfcc;
+  border-radius: 8px;
+}
+.booking-form [aria-invalid="true"] { border-color: var(--error); }
+.radio-group { border: none !important; padding: 0 !important; display: flex !important; gap: 1.5rem !important; }
+.radio-group label { display: flex; gap: 0.4rem; align-items: center; font-weight: 400; }
+.error { color: var(--error); font-size: 0.95rem; margin: 0; }
+.hint { font-size: 0.9rem; margin: 0; }
+
+.summary { display: grid; grid-template-columns: max-content 1fr; gap: 0.5rem 1.5rem; background: var(--light); padding: 1.25rem; border-radius: var(--radius); }
+.summary dt { font-weight: 800; }
+.summary dd { margin: 0; text-transform: capitalize; }
+
+/* ===== Footer ===== */
+.site-footer { background: var(--green); color: #fff; padding: 2.5rem 0 1rem; }
+.site-footer a { color: #fff; }
+.site-footer h2 { font-size: 1.75rem; color: var(--yellow); margin: 0 0 0.5rem; }
+.site-footer ul { list-style: none; padding: 0; margin: 0; }
+.site-footer address { font-style: normal; }
+.site-footer address p { margin: 0.25rem 0; }
+.footer-grid { display: grid; grid-template-columns: auto repeat(3, 1fr); gap: 2rem; }
+.copyright { text-align: center; margin: 2rem 0 0; font-size: 0.9rem; }
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  h1 { font-size: 3rem; }
+  .nav-toggle { display: block; }
+  .nav-list {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #fff;
+    flex-direction: column;
+    padding: 1rem 4%;
+    box-shadow: 0 4px 8px rgba(0,0,0,.1);
+  }
+  .nav-list.open { display: flex; }
+  .hero-inner, .about { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}

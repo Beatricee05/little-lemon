@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Illustration of bruschetta">
+  <rect width="400" height="260" fill="#EE9972"/>
+  <circle cx="200" cy="140" r="95" fill="#EDEFEE"/>
+  <circle cx="200" cy="140" r="70" fill="#FFFFFF"/>
+  <circle cx="200" cy="140" r="52" fill="#D9A05B"/>
+  <circle cx="180" cy="125" r="12" fill="#C0392B"/>
+  <circle cx="218" cy="150" r="10" fill="#C0392B"/>
+  <circle cx="205" cy="118" r="7" fill="#495E57"/>
+</svg>
